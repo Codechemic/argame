@@ -1,0 +1,47 @@
+# Unity generated folders
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Bb]uild/
+/[Bb]uilds/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+
+# IDE files
+.vs/
+.idea/
+.vscode/
+*.csproj
+*.sln
+*.slnx
+*.user
+*.userprefs
+*.suo
+*.pidb
+*.opendb
+*.VC.db
+*.tmp
+*.unityproj
+
+# Android outputs and signing keys
+*.apk
+*.aab
+*.apks
+*.apk.meta
+*.aab.meta
+*.apks.meta
+*.keystore
+*.jks
+*.keystore.meta
+*.jks.meta
+.gradle/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+sysinfo.txt
+
+# Keep Assets, .meta files, Packages and ProjectSettings.
